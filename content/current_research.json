@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "current_research",
+  "title": "Current Research Projects",
+  "last_updated": "December 2026",
+  "items": [
+    {
+      "id": "R01",
+      "title": "Physics-Guided Dual-Teacher Knowledge Distillation for Reliability-Aware Slope Stability Prediction and Spatial Geotechnical Prioritisation at the Edikan Gold Mine, Ghana",
+      "description": [
+        "Conventional slope stability investigations provide valuable engineering assessments but can become computationally demanding across extensive open-pit geometries. This research investigates how simulation-generated geotechnical evidence can guide reliable machine-learning predictions across complex mining environments.",
+        "The framework integrates physics-guided learning, knowledge distillation and spatial geotechnical characterisation to investigate slope stability. Predicted stability conditions are subsequently linked to three-dimensional pit geometries, supporting spatial identification of potentially unstable sections.",
+        "Preliminary interpretations indicate elevated instability concerns across portions of the western and northwestern pit sectors. The research seeks to establish correspondence between computational predictions and observed ground conditions, supporting targeted geotechnical monitoring and prioritisation."
+      ],
+      "subtitle": "Computational Geomechanics · Physics-Guided Artificial Intelligence",
+      "role": null,
+      "image": {
+        "src": "/assets/img/research/R01_Nkosuo_Views_AB_original.png",
+        "alt": "Nkosuo Pit original three-dimensional instability envelope Views A and B",
+        "caption": "Three-dimensional spatial geotechnical characterisation of the Nkosuo Pit — Views A and B",
+        "width": 4120,
+        "height": 1685,
+        "format": "png"
+      },
+      "links": [
+        {
+          "label": "Research Codes — Phases 1, 2 & 3",
+          "url": "https://github.com/frimpongakwasireuben/Colab-Codes/tree/main/Nkosuo_Pit_Slope_Stability",
+          "type": "github"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "Beyond Predictive Accuracy: Trustworthy Physics-Guided Machine Learning for Mine-Dump Factor-of-Safety Assessment",
+      "description": [
+        "Accurate factor-of-safety predictions do not necessarily establish the reliability of machine-learning models under unfamiliar geotechnical conditions. This research investigates whether incorporating mechanical knowledge into predictive models can improve their engineering relevance and trustworthiness.",
+        "The investigation combines physics-guided machine learning, mechanics-based reference assessments, explainability and predictive uncertainty evaluation. Particular attention is given to model behaviour under changing geotechnical parameter distributions and conditions beyond its development domain.",
+        "The research advances factor-of-safety prediction towards reliability-aware engineering assessment, where model applicability and physical consistency inform practical decisions."
+      ],
+      "subtitle": "Geotechnical Engineering · Trustworthy Artificial Intelligence",
+      "role": null,
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "R03",
+      "title": "Explainable Extremal Machine Learning of Landslide Footprint Magnitude Across Geological Regimes in Arunachal Pradesh, India",
+      "description": [
+        "Landslide susceptibility assessments primarily investigate where slope failures may occur, providing limited information about their potential spatial magnitude. However, landslide footprint size influences the extent of environmental damage and exposure of surrounding communities.",
+        "This research investigates landslide footprint magnitude across contrasting geological regimes within Arunachal Pradesh, India. Explainable extremal machine learning will characterise nonlinear relationships between geological, terrain and environmental factors and large landslide footprints.",
+        "The investigation seeks to improve understanding of the conditions associated with extreme landslide magnitudes. Its contribution will complement conventional susceptibility assessment through magnitude-aware geohazard characterisation and spatial risk interpretation."
+      ],
+      "subtitle": "Geohazards · Extreme-Value Modelling · Explainable Artificial Intelligence",
+      "role": null,
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "R04",
+      "title": "From Flood Detection to Model-Ready Inventory: An Integrated GEE Framework for Flood Susceptibility Modelling in Data-Scarce Regions",
+      "description": [
+        "Reliable flood susceptibility modelling depends heavily on the quality and representativeness of historical flood inventories. Satellite-derived flood detection can introduce errors when permanent water bodies or unrelated surface conditions are misidentified as flooding.",
+        "This research develops an automated and optimised Google Earth Engine framework for identifying reliable flood polygons. The framework investigates flood detection, polygon screening, spatial refinement and inventory preparation for subsequent predictive modelling.",
+        "The intended contribution is a reproducible workflow that transforms satellite observations into scientifically defensible, model-ready flood inventories. This approach seeks to improve flood susceptibility assessment, particularly in regions with limited historical flood records."
+      ],
+      "subtitle": "Earth Observation · Automation and Optimisation",
+      "role": null,
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "R05",
+      "title": "PeaceFlood 2030: Forecasting Emerging Urban Flood Exclusion Hotspots in the Greater Accra Metropolitan Area Using GIS and Deep Learning",
+      "description": [
+        "Changing rainfall patterns, rapid urbanisation and landscape modification are progressively altering flood exposure across the Greater Accra Metropolitan Area. Recent flooding has affected neighbourhoods previously considered less vulnerable, highlighting the limitations of static flood assessments.",
+        "PeaceFlood 2030 investigates where emerging flood hotspots could develop by 2030 using spatiotemporal deep learning. The proposed dual-stream U-Net–ConvLSTM framework integrates historical flooding, rainfall, satellite observations, terrain characteristics and urban development patterns.",
+        "Projected flood exposure will be evaluated alongside population distribution, schools, healthcare facilities and transportation infrastructure. The project seeks to identify communities facing emerging risks of service exclusion and support equitable flood preparedness."
+      ],
+      "subtitle": "IFRC Limitless Peace Programme · Urban Flood Resilience",
+      "role": null,
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "R06",
+      "title": "Odaw River Hydrological Restoration and Impact Modelling — Greater Accra, Ghana",
+      "description": [
+        "Waste accumulation and channel obstructions can reduce river conveyance and exacerbate urban flooding during intense rainfall. Effective restoration requires quantitative understanding of how targeted interventions could influence river behaviour and surrounding flood exposure.",
+        "This project investigates the hydrological implications of targeted waste removal and restoration within the Odaw River system. Scenario-based modelling integrates rainfall, drainage characteristics, channel blockage, waste mobilisation and extraction conditions.",
+        "The investigation evaluates potential changes in flow conveyance, velocity, backwater conditions, flood depth and spatial inundation. Its broader objective is to provide quantitative evidence for river restoration planning, environmental improvement and urban flood resilience."
+      ],
+      "subtitle": "TrustGrid / Circular Solutions Ltd · Applied Hydrological Research",
+      "role": "Hydrological Restoration and Impact Modelling Lead",
+      "image": null,
+      "links": []
+    }
+  ]
+}

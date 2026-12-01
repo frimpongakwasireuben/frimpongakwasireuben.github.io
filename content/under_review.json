@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "under_review",
+  "title": "Manuscripts Submitted",
+  "last_updated": "December 2026",
+  "items": [
+    {
+      "id": "M01",
+      "title": "Explainable Modeling of Soil Erosion Susceptibility and Subwatershed Prioritization in the Mandakini River Basin",
+      "description": [
+        "Understanding soil erosion within mountainous watersheds requires reliable characterisation of interacting environmental processes and their spatial variability. This research builds upon previous erosion assessments within the Mandakini River Basin of the Indian Himalayas.",
+        "We integrated the Revised Universal Soil Loss Equation with process-informed machine learning to improve erosion susceptibility characterisation. Explainable artificial intelligence investigates individual and interacting erosion-conditioning factors, revealing relationships underlying spatial susceptibility patterns.",
+        "The framework incorporates conformal prediction, spatial applicability assessment and robust prioritisation of 23 subwatersheds. These contributions support targeted soil conservation and reliability-aware watershed management in mountainous environments."
+      ],
+      "authors": [
+        "Neeraj Bohat",
+        "Reuben Akwasi Frimpong",
+        "Simpi Oliver Walter",
+        "Varun Joshi"
+      ],
+      "journal": "Natural Hazards",
+      "authorship": "Second Author and Corresponding Author",
+      "image": {
+        "src": "/assets/img/research/SWPI_MANDAKINI.png",
+        "alt": "Mandakini subwatershed prioritisation map",
+        "caption": "Spatial prioritisation of subwatersheds within the Mandakini River Basin",
+        "width": 6480,
+        "height": 5220,
+        "format": "png"
+      },
+      "links": [
+        {
+          "label": "Research Codes",
+          "url": "https://github.com/frimpongakwasireuben/Colab-Codes/tree/main/INDIA_MANDAKINI",
+          "type": "github"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Process-Guided Privileged Learning for Adaptive Selection of Groundwater Hydrochemical Assays",
+      "description": [
+        "Comprehensive laboratory analysis can impose considerable financial constraints on routine groundwater monitoring, particularly within resource-limited environments. This research investigates whether historical hydrochemical information can guide more efficient, sample-specific laboratory testing.",
+        "Field-measured electrical conductivity and pH provide the initial information for an automated and optimised assay-selection framework. Chloride, nitrate and sodium constitute a protected analytical core, while additional laboratory measurements respond to sample-specific information requirements.",
+        "Process-guided privileged learning, explainable artificial intelligence and conformal prediction support constituent reconstruction and uncertainty quantification. Depending on acceptable reconstruction uncertainty, the framework demonstrated potential reductions in laboratory assay requirements.",
+        "The research seeks to improve groundwater monitoring efficiency while preserving sufficient hydrochemical evidence for reliable characterisation."
+      ],
+      "authors": [
+        "Reuben Akwasi Frimpong",
+        "et al."
+      ],
+      "journal": "Journal of African Earth Sciences",
+      "authorship": null,
+      "image": {
+        "src": "/assets/img/research/Groundwater_Monitoring_Graphical_Abstract.png",
+        "alt": "Adaptive groundwater hydrochemical assay selection graphical abstract",
+        "caption": "Process-guided privileged learning for adaptive groundwater monitoring",
+        "width": 1983,
+        "height": 793,
+        "format": "png"
+      },
+      "links": []
+    },
+    {
+      "id": "M03",
+      "title": "Process-Informed and Reliability-Aware Water Quality Assessment under Incomplete Laboratory Evidence: Privileged Teacher-Student Modelling and Counterexample-Guided Laboratory Refinement",
+      "description": [
+        "Achieving Sustainable Development Goal 6 requires reliable groundwater quality assessment supported by adequate laboratory evidence. However, incomplete chemical measurements can compromise water-quality classifications and conceal potentially harmful constituent concentrations.",
+        "This research integrates water quality index modelling, privileged teacher-student learning, uncertainty quantification and chemical transferability assessment. Counterexample-guided laboratory refinement identifies measurements requiring further investigation when available chemical evidence cannot support reliable decisions.",
+        "The framework also investigates sequential laboratory testing and analytical evidence gaps across different geographical settings. Its broader contribution is to strengthen groundwater monitoring through targeted laboratory investments and scientifically defensible water-quality decisions."
+      ],
+      "authors": [
+        "Reuben Akwasi Frimpong",
+        "Francis Naah"
+      ],
+      "journal": "Modeling Earth Systems and Environment",
+      "authorship": "First Author and Corresponding Author",
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "M04",
+      "title": "Can Machine Learning Be Trusted with Imperfect Groundwater Data? Error Propagation, Uncertainty Calibration, and Explainable Reliability in Electrical Conductivity Prediction",
+      "description": [
+        "Machine-learning models frequently demonstrate high predictive accuracy under controlled evaluation conditions. However, their reliability becomes uncertain when groundwater chemistry changes or input data contain measurement errors and inconsistencies.",
+        "This research examines how missing observations, measurement uncertainty, scale errors and record mismatches influence electrical conductivity predictions. We integrated hydrochemically separated validation, predictive uncertainty calibration, applicability assessment, selective prediction and explainable artificial intelligence.",
+        "The findings reveal substantial losses in predictive performance under unfamiliar hydrochemical conditions, despite promising internal validation results. The research establishes the importance of conditional trust and explicit reliability assessment when applying machine learning to groundwater monitoring."
+      ],
+      "authors": [
+        "Francis Naah",
+        "Reuben Akwasi Frimpong",
+        "Shadrack Fosu",
+        "Asare Asante-Annor",
+        "Eric Attiah",
+        "Shalom Adjei-Yeboah"
+      ],
+      "journal": "Journal of Groundwater Science and Engineering",
+      "authorship": "Second Author and Corresponding Author",
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "M05",
+      "title": "What Drives Flyrock? An Uncertainty-Aware and Explainable Machine Learning Analysis of Surface Blasting Operations",
+      "description": [
+        "Flyrock remains a significant operational safety concern during surface blasting, threatening personnel, equipment and nearby infrastructure. Conventional predictive approaches provide limited understanding of the interacting blasting parameters influencing flyrock behaviour.",
+        "This collaborative research integrates machine learning, conformal prediction, explainable artificial intelligence and counterfactual analysis to investigate flyrock prediction. The framework examines predictive uncertainty, individual parameter contributions, higher-order interactions and hypothesised influence pathways.",
+        "Its contribution extends conventional flyrock prediction towards interpretable and uncertainty-aware blasting risk assessment. The findings provide a scientific basis for pre-blast safety screening and informed operational decision-making."
+      ],
+      "authors": [
+        "Shalom Adjei-Yeboah",
+        "N. M. Appiah",
+        "M. Miezah-Adams",
+        "Reuben Akwasi Frimpong",
+        "A. D. Twum"
+      ],
+      "journal": "Smart Construction and Sustainable Cities",
+      "authorship": null,
+      "image": null,
+      "links": []
+    }
+  ]
+}
